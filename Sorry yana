@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sorry</title>
+  <style>
+    body {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffecec;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .box {
+      text-align: center;
+    }
+
+    button {
+      padding: 12px 22px;
+      font-size: 16px;
+      margin: 10px;
+    }
+
+    #no {
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>I'm so sorry yana?</h1>
+    <button onclick="yesClick()">Yes</button>
+    <button id="no">No</button>
+  </div>
+
+  <script>
+    const no = document.getElementById("no");
+
+    no.addEventListener("touchstart", moveNo);
+    no.addEventListener("mouseenter", moveNo);
+
+    function moveNo() {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+      no.style.left = x + "px";
+      no.style.top = y + "px";
+    }
+
+    function yesClick() {
+      alert("I knew it 🥺❤️");
+    }
+  </script>
+</body>
+</html>
